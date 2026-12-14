@@ -1,3 +1,6 @@
+-- Copyright (C) 2026 CalamitousFelicitousness
+-- SPDX-License-Identifier: GPL-3.0-or-later
+
 -- Pins favourite products to the top of the Prices page.
 -- Prices is a sub-category of InGameMenuStatisticsFrame: productList shows frame.fillTypes, one table of
 -- fill types per group. A Favourites group is put in front of the game's groups, so every frame method that
