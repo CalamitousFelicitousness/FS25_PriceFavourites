@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="113">
+    <author>CalamitousFelicitousness</author>
+    <version>0.1.0.0</version>
+    <title>
+        <en>Price Favourites</en>
+    </title>
+    <description>
+        <en><![CDATA[Pins your favourite products to the top of the Prices page.
+
+Select a product on the Prices page and use the Add favourite button to pin it in a Favourites group above the other groups. Favourites are kept per player in modSettings/FS25_PriceFavourites.xml and apply to every savegame.]]></en>
+    </description>
+    <iconFilename>icon_priceFavourites.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/PriceFavourites.lua"/>
+    </extraSourceFiles>
+    <l10n>
+        <text name="priceFavourites_section">
+            <en>Favourites</en>
+        </text>
+        <text name="priceFavourites_add">
+            <en>Add favourite</en>
+        </text>
+        <text name="priceFavourites_remove">
+            <en>Remove favourite</en>
+        </text>
+    </l10n>
+</modDesc>
